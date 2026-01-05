@@ -4,9 +4,9 @@
  */
 
 define('DB_HOST', 'localhost');
-define('DB_NAME', 'quiz_platform');
+define('DB_NAME', 'platfrom-qodex-v2');
 define('DB_USER', 'root');
-define('DB_PASS', '');
+define('DB_PASS', 'ok');
 define('DB_CHARSET', 'utf8mb4');
 
 // Configuration des sessions sécurisées

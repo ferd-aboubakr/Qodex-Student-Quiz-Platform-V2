@@ -10,7 +10,11 @@ require_once '../../classes/Security.php';
 
 // Si déjà connecté, rediriger
 if (Security::isLoggedIn()) {
-    header('Location: ../teacher/dashboard.php');
+    if ($_SESSION['user_role'] === 'enseignant') {
+        header('Location: ../teacher/dashboard.php');
+    } else {
+        header('Location: ../student/dashboard.php');
+    }
     exit();
 }
 
